@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.2
+
+### Patch Changes
+
+- 72d9fd3: Support Contracts 27 in authoring APIs.
+
 ## 0.10.1
 
 ### Patch Changes
