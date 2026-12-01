@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.1
+
+### Patch Changes
+
+- 8f4df0e: Support the released ZORA 28.1.3 authoring and reader-free APIs while retaining compatible ZORA 27 support.
+
 ## 0.10.0
 
 ### Minor Changes
