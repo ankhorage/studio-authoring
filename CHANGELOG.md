@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.3
+
+### Patch Changes
+
+- 9f6787c: Prepare the authoring package for React Native 0.88 and React 19.3 while retaining the existing supported peer lines.
+
 ## 0.10.2
 
 ### Patch Changes
