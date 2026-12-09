@@ -1,5 +1,4 @@
 import { Button, Field, Text, TextInput } from '@ankhorage/zora/reader-free';
-import type { NativeSyntheticEvent, TextInputEndEditingEventData } from 'react-native';
 import { View } from 'react-native';
 
 import { createInitialAuthoringValue } from '../application/createInitialAuthoringValue.js';
@@ -51,7 +50,7 @@ function Map(props: {
                 defaultValue={entry.key}
                 readOnly={!entry.authored}
                 autoCapitalize="none"
-                onEndEditing={(event: NativeSyntheticEvent<TextInputEndEditingEventData>) =>
+                onEndEditing={(event) =>
                   rename(model, entry.key, entry.authored, event.nativeEvent.text, onMutation)
                 }
               />
@@ -146,7 +145,7 @@ function Registry(props: {
           <TextInput
             placeholder="Entity identity · press Enter to add"
             autoCapitalize="none"
-            onSubmitEditing={(event: NativeSyntheticEvent<TextInputEndEditingEventData>) =>
+            onSubmitEditing={(event) =>
               addRegistryEntity(model, event.nativeEvent.text, onMutation)
             }
           />
