@@ -145,9 +145,9 @@ function Registry(props: {
           <TextInput
             placeholder="Entity identity · press Enter to add"
             autoCapitalize="none"
-            onSubmitEditing={(event: Parameters<NonNullable<TextInputProps['onSubmitEditing']>>[0]) =>
-              addRegistryEntity(model, event.nativeEvent.text, onMutation)
-            }
+            onSubmitEditing={(
+              event: Parameters<NonNullable<TextInputProps['onSubmitEditing']>>[0],
+            ) => addRegistryEntity(model, event.nativeEvent.text, onMutation)}
           />
         ) : (
           <FiniteRegistryAdd model={model} onMutation={onMutation} />
