@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.0
+
+### Minor Changes
+
+- f35d2f0: Require `@ankhorage/zora` `^29.0.0` as the optional peer dependency, dropping support for ZORA 27 and 28.
+
 ## 0.10.3
 
 ### Patch Changes
