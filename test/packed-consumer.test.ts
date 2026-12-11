@@ -77,8 +77,8 @@ async function verifyPackedScreenContract(): Promise<void> {
         version: '0.0.0',
         dependencies: {
           '@ankhorage/studio-authoring': `file:${join(packageDirectory, archive!)}`,
-          '@ankhorage/zora': '28.1.3',
-          react: '19.2.3',
+          '@ankhorage/zora': '29.0.0',
+          react: '19.3.0',
           'react-native': '0.86.3',
           typescript: '^5.9.3',
         },
