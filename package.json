@@ -56,7 +56,6 @@
     "version-packages": "ankhorage-changeset version"
   },
   "dependencies": {
-    "@ankhorage/contracts": "^27.0.0",
     "@ankhorage/utility": "^1.10.0"
   },
   "peerDependencies": {
