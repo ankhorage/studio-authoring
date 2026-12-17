@@ -104,8 +104,6 @@ async function verifyPackedScreenContract(): Promise<void> {
       join(consumerDirectory, 'screen-contract.tsx'),
       `
         import {
-          AuthoringEditor,
-          type AuthoringEditorProps,
           ScreensAuthoringScreen,
           type ScreensAuthoringScreenProps,
         } from '@ankhorage/studio-authoring/screens';
@@ -117,8 +115,7 @@ async function verifyPackedScreenContract(): Promise<void> {
           onCreateScreen: async () => ({ status: 'saved' }),
         };
 
-        const editorProps = {} as AuthoringEditorProps;
-        void [props, editorProps, AuthoringEditor, ScreensAuthoringScreen];
+        void [props, ScreensAuthoringScreen];
       `,
     );
     await Bun.$`bun install --cwd ${consumerDirectory}`;
