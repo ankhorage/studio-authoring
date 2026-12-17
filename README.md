@@ -1,11 +1,12 @@
 # Studio Authoring
 
 `@ankhorage/studio-authoring` is the standalone, reusable authoring core for Ankhorage
-applications. It owns portable authoring context actions, manifest draft policy, inspector route
-identity, and the portable `/ankh` route catalog.
+applications. It owns the portable `/ankh` route catalog and the Screens authoring screen.
 
-Host composition, manifest persistence, generated Expo Router delivery, runtime overlays, and
-renderer UI remain external adapter responsibilities.
+Context actions belong to manifest configuration. Navigation and route parameters belong to
+Navigator and the existing utility APIs. Manifest drafts and persistence belong to Projects. Host
+composition, generated Expo Router delivery, runtime overlays, and renderer UI remain external
+adapter responsibilities.
 
 ## Development
 
