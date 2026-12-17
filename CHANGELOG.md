@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.0
+
+### Minor Changes
+
+- 272dc50: Remove the superseded authoring-state, selection, and runtime-overlay modules and their public exports. Runtime state, `createRuntimeAuthoringOverlayConfig`, and ZORA's `RuntimeAuthoringOverlay` are the canonical replacements.
+
 ## 0.14.0
 
 ### Minor Changes
