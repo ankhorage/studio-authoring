@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.0
+
+### Minor Changes
+
+- 455817e: Remove the legacy manifest draft persistence API. Projects owns manifest revisions, conflict handling, persistence, and reload behavior.
+
 ## 0.15.0
 
 ### Minor Changes
