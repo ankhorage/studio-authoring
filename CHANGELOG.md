@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.0
+
+### Minor Changes
+
+- f9a87d8: Remove the obsolete descriptor authoring model, mutation helpers, instance property authoring and the React `AuthoringEditor`. Use the published Structure and ZORA APIs instead. Route delivery and `ScreensAuthoringScreen` are unchanged.
+
 ## 0.13.0
 
 ### Minor Changes
